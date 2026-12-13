@@ -9,7 +9,7 @@ class FinancialCalculations(Analytics):
             'income': income,
             'expenses': expenses,
             'balance': balance,
-            'savings_rate': balance / income * 100 if income > 0 else 0.0,
+            'savings_rate': round(balance / income * 100, 2) if income > 0 else 0.0,
         }
 
     def budget_status(self, budget, category=None):
